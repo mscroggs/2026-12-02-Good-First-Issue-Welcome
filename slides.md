@@ -11,7 +11,7 @@ theme: default
 
 ### [@samcunliffe](https://github.com/samcunliffe) [@mscroggs](https://github.com/mscroggs) [@dpshelio](https://github.com/dpshelio/) [@paddyroddy](https://github.com/paddyroddy) [@connoraird](https://github.com/connoraird)
 
-2025-12-03
+2026-12-02
 
 ---
 
