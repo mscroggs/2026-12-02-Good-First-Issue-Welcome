@@ -100,6 +100,7 @@ Find a project and an issue you think you can fix. Looking for the ![h:1em](asse
 
 If a project doesn't have contributor guidelines, a typical workflow is:
 
+0. Read contributor guidelines
 1. [Fork] the project's repository, clone (`git clone`) your fork onto your laptop.
 2. Fix the issue.
 3. Commit (`git commit`) your fix, push to your fork (`git push`).
